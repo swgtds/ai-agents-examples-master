@@ -1,0 +1,44 @@
+{
+  "name": "vercel-cometchat-agent",
+  "version": "1.0.0",
+  "description": "A Vercel AI SDK agent integrated with CometChat using the BYOA (Bring Your Own Agent) model",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx --watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "vercel-dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "vercel",
+    "ai",
+    "cometchat",
+    "agent",
+    "chatbot",
+    "ai-sdk"
+  ],
+  "author": "Cometchat Team (https://cometchat.com)",
+  "license": "https://www.cometchat.com/legal-terms-of-service",
+  "dependencies": {
+    "@ai-sdk/openai": "^2.0.52",
+    "@cometchat/vercel-adapter": "^0.0.1-beta",
+    "ai": "5.0.63",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.0",
+    "@vercel/node": "^3.0.0",
+    "tsx": "^4.6.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
